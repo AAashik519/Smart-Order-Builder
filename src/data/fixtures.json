@@ -1,0 +1,250 @@
+
+{
+  "menu": {
+    "id": "breakfast",
+    "name": "Build Your Breakfast",
+    "basePrice": 25000,
+    "groups": [
+      {
+        "id": "bread",
+        "name": "Bread",
+        "min": 1,
+        "max": 1,
+        "options": [
+          {
+            "id": "toast",
+            "name": "Toast",
+            "price": 0,
+            "imageUrl": "https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=600&q=80",
+            "ingredients": [{ "ingredientId": "toast", "quantity": 1 }]
+          },
+          {
+            "id": "paratha",
+            "name": "Paratha",
+            "price": 2000,
+            "imageUrl": "https://images.unsplash.com/photo-1565557623262-b51c2513a641?auto=format&fit=crop&w=600&q=80",
+            "ingredients": [{ "ingredientId": "paratha", "quantity": 1 }]
+          },
+          {
+            "id": "croissant",
+            "name": "Croissant",
+            "price": 6000,
+            "imageUrl": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=600&q=80",
+            "ingredients": [{ "ingredientId": "croissant", "quantity": 1 }]
+          }
+        ]
+      },
+      {
+        "id": "eggs",
+        "name": "Eggs",
+        "min": 2,
+        "max": 6,
+        "step": 2,
+        "options": [
+          {
+            "id": "fried",
+            "name": "Fried Egg",
+            "price": 3000,
+            "imageUrl": "https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=600&q=80",
+            "ingredients": [{ "ingredientId": "egg", "quantity": 1 }]
+          },
+          {
+            "id": "scrambled",
+            "name": "Scrambled Egg",
+            "price": 3500,
+            "imageUrl": "https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=600&q=80",
+            "ingredients": [{ "ingredientId": "egg", "quantity": 1 }]
+          },
+          {
+            "id": "omelette",
+            "name": "Omelette",
+            "price": 7000,
+            "imageUrl": "https://images.unsplash.com/photo-1510693206972-df098062cb71?auto=format&fit=crop&w=600&q=80",
+            "ingredients": [{ "ingredientId": "egg", "quantity": 2 }]
+          }
+        ]
+      },
+      {
+        "id": "protein",
+        "name": "Protein",
+        "min": 1,
+        "max": 3,
+        "options": [
+          {
+            "id": "sausage",
+            "name": "Chicken Sausage",
+            "price": 6000,
+            "imageUrl": "https://images.unsplash.com/photo-1528605248644-14dd04022da1?auto=format&fit=crop&w=600&q=80",
+            "ingredients": [{ "ingredientId": "sausage", "quantity": 1 }]
+          },
+          {
+            "id": "bacon",
+            "name": "Beef Bacon",
+            "price": 9000,
+            "imageUrl": "https://images.unsplash.com/photo-1529193591184-b1d58069ecdd?auto=format&fit=crop&w=600&q=80",
+            "ingredients": [{ "ingredientId": "bacon", "quantity": 1 }]
+          },
+          {
+            "id": "tofu",
+            "name": "Tofu",
+            "price": 5000,
+            "imageUrl": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=600&q=80",
+            "ingredients": [{ "ingredientId": "tofu", "quantity": 1 }]
+          }
+        ]
+      },
+      {
+        "id": "extras",
+        "name": "Extras",
+        "min": 0,
+        "max": 4,
+        "options": [
+          {
+            "id": "hashbrown",
+            "name": "Hash Brown",
+            "price": 4000,
+            "imageUrl": "https://images.unsplash.com/photo-1518013431117-eb1465fa5752?auto=format&fit=crop&w=600&q=80",
+            "ingredients": [{ "ingredientId": "hashbrown", "quantity": 1 }]
+          },
+          {
+            "id": "mushroom",
+            "name": "Mushroom",
+            "price": 3000,
+            "imageUrl": "https://images.unsplash.com/photo-1504545102780-26774c1bb073?auto=format&fit=crop&w=600&q=80",
+            "ingredients": [{ "ingredientId": "mushroom", "quantity": 1 }]
+          },
+          {
+            "id": "beans",
+            "name": "Baked Beans",
+            "price": 2500,
+            "imageUrl": "https://images.unsplash.com/photo-1515543904379-3d757afe72e4?auto=format&fit=crop&w=600&q=80",
+            "ingredients": [{ "ingredientId": "beans", "quantity": 1 }]
+          },
+          {
+            "id": "cheese",
+            "name": "Cheese",
+            "price": 3500,
+            "imageUrl": "https://images.unsplash.com/photo-1486297678162-eb2a19b0a32d?auto=format&fit=crop&w=600&q=80",
+            "ingredients": [{ "ingredientId": "cheese", "quantity": 1 }]
+          }
+        ]
+      },
+      {
+        "id": "sauce",
+        "name": "Sauce",
+        "min": 0,
+        "maxDistinct": 2,
+        "maxPerOption": 1,
+        "options": [
+          {
+            "id": "ketchup",
+            "name": "Ketchup",
+            "price": 0,
+            "imageUrl": "https://images.unsplash.com/photo-1472476443507-c7a5948772fc?auto=format&fit=crop&w=600&q=80",
+            "ingredients": []
+          },
+          {
+            "id": "hollandaise",
+            "name": "Hollandaise",
+            "price": 2500,
+            "imageUrl": "https://images.unsplash.com/photo-1472476443507-c7a5948772fc?auto=format&fit=crop&w=600&q=80",
+            "ingredients": [{ "ingredientId": "hollandaise", "quantity": 1 }]
+          },
+          {
+            "id": "chili",
+            "name": "Chili Sauce",
+            "price": 1000,
+            "imageUrl": "https://images.unsplash.com/photo-1472476443507-c7a5948772fc?auto=format&fit=crop&w=600&q=80",
+            "ingredients": []
+          }
+        ]
+      }
+    ]
+  },
+  "ingredients": [
+    { "id": "egg", "name": "Egg", "stock": 10 },
+    { "id": "sausage", "name": "Chicken Sausage", "stock": 4 },
+    { "id": "bacon", "name": "Beef Bacon", "stock": 3 },
+    { "id": "tofu", "name": "Tofu", "stock": 5 },
+    { "id": "croissant", "name": "Croissant", "stock": 2 },
+    { "id": "paratha", "name": "Paratha", "stock": 10 },
+    { "id": "toast", "name": "Toast", "stock": 20 },
+    { "id": "hashbrown", "name": "Hash Brown", "stock": 6 },
+    { "id": "mushroom", "name": "Mushroom", "stock": 6 },
+    { "id": "beans", "name": "Baked Beans", "stock": 8 },
+    { "id": "cheese", "name": "Cheese", "stock": 4 },
+    { "id": "hollandaise", "name": "Hollandaise", "stock": 5 }
+  ],
+"rules": [
+  {
+    "id": "R1",
+    "type": "requires",
+    "sourceOptionId": "hollandaise",
+    "targetOptionIds": ["scrambled", "omelette"],
+    "targetGroupId": "eggs"
+  },
+  {
+    "id": "R2",
+    "type": "excludes",
+    "sourceOptionId": "tofu",
+    "targetOptionIds": ["sausage", "bacon"],
+    "targetGroupId": "protein"
+  },
+  {
+    "id": "R3",
+    "type": "overrideLimit",
+    "sourceOptionId": "croissant",
+    "targetGroupId": "extras",
+    "max": 2
+  },
+  {
+    "id": "R4",
+    "type": "excludes",
+    "sourceOptionId": "chili",
+    "targetOptionIds": ["hollandaise"],
+    "targetGroupId": "sauce"
+  }
+],
+  "pricingRules": [
+    {
+      "id": "P1",
+      "type": "percentageDiscount",
+      "condition": {
+        "groupId": "eggs",
+        "minimum": 4,
+        "secondGroupId": "protein",
+        "secondMinimum": 2
+      },
+      "discountPercent": 10,
+      "applyTo": "step2"
+    },
+    {
+      "id": "P2",
+      "type": "buyExtraGetCheapestFree",
+      "groupId": "extras",
+      "buyQuantity": 3,
+      "freeQuantity": 1,
+      "selection": "cheapest"
+    }
+  ],
+  "promos": [
+    {
+      "id": "C1",
+      "code": "FIXED100",
+      "type": "fixed",
+      "discountAmount": 10000,
+      "minimumSubtotal": 120000,
+      "description": "100 BDT off on orders above 1200 BDT."
+    },
+    {
+      "id": "C2",
+      "code": "MORNING15",
+      "type": "percentage",
+      "discountPercent": 15,
+      "maximumDiscount": 15000,
+      "validBefore": "11:00",
+      "timezone": "Asia/Dhaka",
+      "description": "15% off, maximum 150 BDT, before 11 AM."
+    }
+  ]
+}
