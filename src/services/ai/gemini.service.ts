@@ -10,7 +10,10 @@ import {
 } from "./ai-tools.ts";
 
 const API_KEY = import.meta.env.VITE_GEMINI_API_KEY;
-const MODEL = "gemini-2.5-flash";
+// SDK 3 posts to /v1/interactions by default. That path 404s; Interactions is on v1beta.
+// gemini-2.5-flash is retired for new keys and also returns 404.
+const API_VERSION = "v1beta";
+const MODEL = "gemini-3.5-flash-lite";
 
 const SYSTEM_INSTRUCTION = `
 You are the personal AI assistant of Smart Canteen.
@@ -75,6 +78,7 @@ const getAIClient = () => {
 
   return new GoogleGenAI({
     apiKey: API_KEY,
+    apiVersion: API_VERSION,
     httpOptions: {
       timeout: 15000,
     },
@@ -156,6 +160,15 @@ export const describeGeminiError = (error: unknown): string => {
     message.includes("econn")
   ) {
     return "Network error while calling Gemini. Check your connection and try again.";
+  }
+
+  if (
+    message.includes("404") ||
+    message.includes("not_found") ||
+    message.includes("not found") ||
+    message.includes("no longer available")
+  ) {
+    return "Gemini model was not found (404). The assistant uses gemini-3.5-flash-lite on the v1beta Interactions API.";
   }
 
   return "Gemini could not answer just now. Try again.";

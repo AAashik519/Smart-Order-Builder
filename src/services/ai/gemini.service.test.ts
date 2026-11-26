@@ -37,7 +37,7 @@ describe("gemini assistant", () => {
 
       expect(answer).toBe(CANNOT_ANSWER_MESSAGE);
       expect(create.mock.calls[0]?.[0]).toMatchObject({
-        model: "gemini-2.5-flash",
+        model: "gemini-3.5-flash-lite",
       });
     } catch (error) {
       expect(error).toBeInstanceOf(Error);
@@ -91,5 +91,6 @@ describe("gemini assistant", () => {
     expect(describeGeminiError(new Error("Failed to fetch"))).toContain(
       "Network",
     );
+    expect(describeGeminiError(new Error("404 NOT_FOUND"))).toContain("404");
   });
 });
